@@ -1,0 +1,16 @@
+{
+  "name": "deliverable-docs",
+  "description": "납품 산출물(docs/output) 생성·검증·검수 절차 — ERD·테이블/API 정의서·코드·배치·구성도와 PDF",
+  "version": "1.0.0",
+  "author": {
+    "name": "RADCNS"
+  },
+  "keywords": [
+    "deliverables",
+    "documentation",
+    "erd",
+    "api-spec",
+    "pdf",
+    "korean"
+  ]
+}

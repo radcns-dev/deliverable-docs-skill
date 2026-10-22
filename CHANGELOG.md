@@ -1,0 +1,11 @@
+# Changelog
+
+## 1.0.0 (2026-10-22)
+
+첫 공개. NB B2B 포털 납품 산출물(docs/output 31개 문서·ERD 15·PDF)을 세 라운드 검수로 완성하며 확정한 구조와 절차를 스킬로 옮겼다.
+
+- SKILL.md: 원칙 8, 절차 11단계, 설정 파일(프로젝트별 값) 규칙
+- references/structure.md: 폴더 구조, 폴더별 근거·생성 방식, 손 문서 공통 틀
+- references/checks.md: 검사 명령 순서, 각 도구가 보는 것·안 보는 것, 생성기·PDF 규칙
+- references/pitfalls.md: 실제로 겪은 함정 30여 건
+- references/review-template.md: 검증 보고 형식, 결정 기록, 검수 지시서 골격
