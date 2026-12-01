@@ -4,8 +4,8 @@
     "name": "RADCNS"
   },
   "metadata": {
-    "description": "커밋 메시지와 코드 주석을 사람이 쓴 것처럼 남기게 하는 Claude Code 스킬",
-    "version": "1.2.0"
+    "description": "납품 산출물(docs/output)을 만들고 검증·검수하는 Claude Code 스킬",
+    "version": "1.0.0"
   },
   "plugins": [
     {
