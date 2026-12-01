@@ -6,8 +6,17 @@
 
 ## 설치
 
+RADCNS 플러그인을 세트로 설치하려면 `radcns-dev` 목록을 추가한다. 짝으로 쓰는 `writing-style` 도 같은 목록에서 받는다.
+
 ```bash
-claude plugin marketplace add radcns-dev   # 이미 추가돼 있으면 생략
+claude plugin marketplace add radcns-dev/marketplace   # 이미 추가돼 있으면 생략
+claude plugin install deliverable-docs@radcns-dev --scope project
+```
+
+이 저장소만 받아 시험할 때는 받은 폴더를 마켓플레이스로 추가한다(이 저장소의 목록 이름도 `radcns-dev` 라서, 이미 추가해 둔 것이 있으면 `claude plugin marketplace remove radcns-dev` 로 먼저 지운다).
+
+```bash
+claude plugin marketplace add /path/to/deliverable-docs
 claude plugin install deliverable-docs@radcns-dev --scope project
 ```
 
