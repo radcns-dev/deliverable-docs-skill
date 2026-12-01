@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 (2026-12-01)
+
+플러그인 이름을 `deliverable-docs-skill` 로 바꿨다(스킬만 든 플러그인은 이름 끝에 `-skill` 을 붙이는 규칙). 스킬 내용과 스킬 폴더 이름은 그대로다. 로컬 시험용 목록 이름도 `radcns-dev` 에서 `deliverable-docs-skill` 로 바꿨다.
+
 ## 1.0.0 (2026-10-22)
 
 첫 공개. NB B2B 포털 납품 산출물(docs/output 31개 문서·ERD 15·PDF)을 세 라운드 검수로 완성하며 확정한 구조와 절차를 스킬로 옮겼다.
