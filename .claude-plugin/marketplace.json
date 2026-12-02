@@ -1,18 +1,18 @@
 {
-  "name": "deliverable-docs-skill",
+  "name": "radcns-deliverable-docs",
   "owner": {
     "name": "RADCNS"
   },
   "metadata": {
-    "description": "deliverable-docs-skill 를 로컬 폴더에서 바로 설치해 시험하기 위한 목록(RADCNS)",
-    "version": "1.1.0"
+    "description": "radcns-deliverable-docs 를 로컬 폴더에서 바로 설치해 시험하기 위한 목록(RADCNS)",
+    "version": "1.2.0"
   },
   "plugins": [
     {
-      "name": "deliverable-docs-skill",
+      "name": "radcns-deliverable-docs",
       "source": "./",
       "description": "납품 산출물(docs/output) 생성·검증·검수 절차",
-      "version": "1.1.0"
+      "version": "1.2.0"
     }
   ]
 }

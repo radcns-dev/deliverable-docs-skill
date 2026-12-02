@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 (2026-12-02)
+
+플러그인 이름을 `radcns-deliverable-docs` 으로 바꿨다. RADCNS 플러그인은 `radcns-<이름>` 으로 맞추기로 했다. 저장소 이름과 스킬 내용은 그대로다. 로컬 시험용 목록 이름도 `radcns-deliverable-docs` 으로 바꿨다.
+
 ## 1.1.0 (2026-12-01)
 
 플러그인 이름을 `deliverable-docs-skill` 로 바꿨다(스킬만 든 플러그인은 이름 끝에 `-skill` 을 붙이는 규칙). 스킬 내용과 스킬 폴더 이름은 그대로다. 로컬 시험용 목록 이름도 `radcns-dev` 에서 `deliverable-docs-skill` 로 바꿨다.
