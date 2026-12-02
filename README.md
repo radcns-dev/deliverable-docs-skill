@@ -47,4 +47,4 @@ skills/deliverable-docs/
 
 ## 라이선스
 
-RADCNS 내부용. 외부 공개 시 별도 표기.
+MIT. `LICENSE` 참고.

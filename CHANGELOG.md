@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 (2026-12-02)
+
+라이선스를 MIT 로 정했다. `LICENSE` 를 넣었다.
+
 ## 1.2.0 (2026-12-02)
 
 플러그인 이름을 `radcns-deliverable-docs` 으로 바꿨다. RADCNS 플러그인은 `radcns-<이름>` 으로 맞추기로 했다. 저장소 이름과 스킬 내용은 그대로다. 로컬 시험용 목록 이름도 `radcns-deliverable-docs` 으로 바꿨다.

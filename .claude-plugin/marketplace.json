@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "radcns-deliverable-docs 를 로컬 폴더에서 바로 설치해 시험하기 위한 목록(RADCNS)",
-    "version": "1.2.0"
+    "version": "1.2.1"
   },
   "plugins": [
     {
       "name": "radcns-deliverable-docs",
       "source": "./",
       "description": "납품 산출물(docs/output) 생성·검증·검수 절차",
-      "version": "1.2.0"
+      "version": "1.2.1"
     }
   ]
 }
